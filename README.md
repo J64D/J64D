@@ -35,6 +35,7 @@ Sou engenheiro de software com foco em desenvolvimento de produtos digitais, API
 
 - LinkedIn: [Jarod da Silva Pereira](https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/)
 - Portfólio: [scarletstudio.com.br](https://scarletstudio.com.br)
+- Portfólio: [J64D](https://j64d-portifolio.vercel.app)
 - E-mail: [jarodsystem64@gmail.com](mailto:jarodsystem64@gmail.com)
 
 ---
