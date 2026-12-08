@@ -2,7 +2,7 @@
 
 # Jarod da Silva 👋
 
-**Engenheiro de Software · Líder Técnico · Fundador da Scarlet Studio**
+**Engenheiro de Software  ·  Scarlet Studio**
 
 [LinkedIn](https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/) · [Portfólio](https://scarletstudio.com.br) · [E-mail](mailto:jarodsystem64@gmail.com)
 
