@@ -1,7 +1,7 @@
 <div align="center">
-  
+
 ![Jarod Silva — Dev Fullstack, Backend e Game Dev](assets/banner.jpg)
-  
+
 </div>
 
 <div align="center">
@@ -18,12 +18,11 @@
 
 </div>
 
-## O que eu faço
+<div align="center">
 
-- **Backend** — APIs REST com Node.js, TypeScript, C# .NET e Python, com autenticação, validação, filas e integração com bancos relacionais e NoSQL
-- **Frontend** — interfaces com React, React Native, Angular e Vue, com foco em usabilidade e performance
-- **Dados e IA aplicada** — análise preditiva, automação e agentes de IA integrados a produtos reais
-- **Cloud e deploy** — Docker, AWS, Azure, Vercel e Render, com projetos no ar e monitorados
+![O que eu faço — Backend, Frontend, Dados e IA aplicada, Cloud e Deploy](assets/o-que-eu-faco.png)
+
+</div>
 
 ## Stack
 
@@ -41,7 +40,7 @@
 ![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=J64D&layout=compact&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)
 
 </div>
-  
+
 ## Projetos em destaque
 
 | Projeto | O que é | Stack | Status |
