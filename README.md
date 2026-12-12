@@ -1,7 +1,14 @@
 <div align="center">
   
-  ![Jarod Silva — Dev Fullstack, Backend e Game Dev](assets/banner.jpg)
+![Jarod Silva — Dev Fullstack, Backend e Game Dev](assets/banner.jpg)
   
+</div>
+
+<div align="center">
+
+![Estatísticas do GitHub de Jarod Silva](https://github-readme-stats.vercel.app/api?username=J64D&show_icons=true&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&hide_border=false&locale=pt-br)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=J64D&layout=compact&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)
+
 </div>
   
 <div align="center">
