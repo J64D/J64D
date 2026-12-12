@@ -90,12 +90,7 @@
 [![Chatbot WhatsApp](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Chatbot-Whatsapp-Profissional&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Chatbot-Whatsapp-Profissional)
 [![Tori Studio](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Tori-studio-Editora-website&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Tori-studio-Editora-website)
 [![Ápice Automotive](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=website-automobileAPICE&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/website-automobileAPICE)
-
-</div>
-
-<div align="center">
-
-[![Ajudante de Costura na Play Store](https://img.shields.io/badge/Ajudante_de_Costura-Google_Play-0d0d0d?style=for-the-badge&logo=google-play&logoColor=ff2a2a&labelColor=0d0d0d)](https://play.google.com/store/apps/details?id=com.scarletstudio.ajudantedecostura)
+[![Ajudante de Costura](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Ajudante-De-Costura&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Ajudante-De-Costura)
 
 </div>
 
