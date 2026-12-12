@@ -4,7 +4,7 @@
 
 **Desenvolvedor Full Stack · Node.js · TypeScript · React · C# .NET**
 
-[LinkedIn](https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/) · [Portfólio](https://scarletstudio.com.br) · [E-mail](mailto:jarodsystem64@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/) · [Portfólio](https://j64d-portifolio.vercel.app) · [E-mail](mailto:jarodsystem64@gmail.com)
 
 </div>
 
@@ -54,7 +54,7 @@ Atualmente desenvolvo na Scarlet Studio, onde atuo em projetos de software, game
 ## Contato
 
 - LinkedIn: [Jarod da Silva Pereira](https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/)
-- Portfólio: [scarletstudio.com.br](https://scarletstudio.com.br)
+- Portfólio: [j64d-portifolio.vercel.app](https://j64d-portifolio.vercel.app)
 - E-mail: [jarodsystem64@gmail.com](mailto:jarodsystem64@gmail.com)
 
 ---
