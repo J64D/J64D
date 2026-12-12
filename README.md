@@ -6,11 +6,7 @@
 
 <div align="center">
 
-# Jarod da Silva 👋
-
-**Desenvolvedor Full Stack · Node.js · TypeScript · React · C# .NET**
-
-[LinkedIn](https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/) · [Portfólio](https://j64d-portifolio.vercel.app) · [E-mail](mailto:jarodsystem64@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/) [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://j64d-portifolio.vercel.app) [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jarodsystem64@gmail.com)
 
 </div>
 
