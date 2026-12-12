@@ -1,4 +1,10 @@
 <div align="center">
+  
+  ![Jarod Silva — Dev Fullstack, Backend e Game Dev](assets/banner.jpg)
+  
+</div>
+  
+<div align="center">
 
 # Jarod da Silva 👋
 
