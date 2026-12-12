@@ -82,15 +82,18 @@
 
 ## Projetos em destaque
 
-| Projeto | O que é | Stack | Status |
-| --- | --- | --- | --- |
-| [Aurenza](https://github.com/J64D/Aurenza) | ERP de estoque, compras e fornecedores, com painel e API própria | React, TypeScript, Node.js, PostgreSQL, Redis, Docker | [No ar](https://aurenza-beryl.vercel.app) |
-| [WorkerIn](https://github.com/J64D/WorkerIn) | Plataforma de contratação e matchmaking, com chat em tempo real e videochamada | JavaScript, Node.js, Supabase, WebRTC | Em desenvolvimento |
-| [API de Análise Preditiva](https://github.com/J64D/-API-DeAnalise-Preditiva-e-Auditoria-de-Checklists-com-IA) | API de análise preditiva e auditoria de checklists com IA | Node.js, TypeScript | No GitHub |
-| [Chatbot WhatsApp](https://github.com/J64D/Chatbot-Whatsapp-Profissional) | Atendimento e vendas automatizadas no WhatsApp, com catálogo, Pix e frete | Python, Selenium | No GitHub |
-| [Tori Studio](https://github.com/J64D/Tori-studio-Editora-website) | Site de editora com catálogo e leitura | React, Vite, TypeScript | [No ar](https://tori-studio-editora-website.vercel.app) |
-| [Ápice Automotive](https://github.com/J64D/website-automobileAPICE) | Site institucional para o setor automotivo | React, Vite, TypeScript | [No ar](https://website-automobile-976v.vercel.app) |
-| [Ajudante de Costura](https://play.google.com/store/apps/details?id=com.scarletstudio.ajudantedecostura) | App para costura, publicado na Play Store | Kotlin, Android, Firebase | [Na Play Store](https://play.google.com/store/apps/details?id=com.scarletstudio.ajudantedecostura) |
+<div align="center">
+
+[![Aurenza](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Aurenza&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Aurenza)
+[![WorkerIn](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=WorkerIn&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/WorkerIn)
+[![API de Análise Preditiva](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=-API-DeAnalise-Preditiva-e-Auditoria-de-Checklists-com-IA&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/-API-DeAnalise-Preditiva-e-Auditoria-de-Checklists-com-IA)
+[![Chatbot WhatsApp](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Chatbot-Whatsapp-Profissional&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Chatbot-Whatsapp-Profissional)
+[![Tori Studio](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Tori-studio-Editora-website&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Tori-studio-Editora-website)
+[![Ápice Automotive](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=website-automobileAPICE&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/website-automobileAPICE)
+
+[Ajudante de Costura](https://play.google.com/store/apps/details?id=com.scarletstudio.ajudantedecostura) — app para costura, publicado na Play Store
+
+</div>
 
 ## Em produção
 
