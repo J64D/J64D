@@ -16,11 +16,11 @@
 
 ---
 
-## Sobre mim
+<div align="center">
 
-Sou desenvolvedor full stack com 5 anos de trajetória construindo produtos digitais: APIs, sistemas web, aplicativos e automações. Trabalho do banco de dados à interface, com foco em código limpo, entregas que funcionam em produção e soluções que resolvem problemas reais de negócio.
+![Sobre mim / About Me — desenvolvedor full stack com 5 anos de trajetória](assets/sobre-mim.png)
 
-Atualmente desenvolvo na Scarlet Studio, onde atuo em projetos de software, games e produtos digitais.
+</div>
 
 ## O que eu faço
 
