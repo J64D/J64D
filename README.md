@@ -95,7 +95,7 @@
 
 <div align="center">
 
-[![Ajudante de Costura na Play Store](https://img.shields.io/badge/Ajudante_de_Costura-Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.scarletstudio.ajudantedecostura)
+[![Ajudante de Costura na Play Store](https://img.shields.io/badge/Ajudante_de_Costura-Google_Play-0d0d0d?style=for-the-badge&logo=google-play&logoColor=ff2a2a&labelColor=0d0d0d)](https://play.google.com/store/apps/details?id=com.scarletstudio.ajudantedecostura)
 
 </div>
 
