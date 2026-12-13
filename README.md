@@ -80,7 +80,11 @@
 
 </div>
 
-## Projetos em destaque
+<div align="center">
+
+![Projetos em destaque](assets/projetos-em-destaque.png)
+
+</div>
 
 <div align="center">
 
@@ -94,14 +98,18 @@
 
 </div>
 
-## Em produção
+<div align="center">
+
+![Em produção](assets/em-producao.png)
+
+</div>
 
 <div align="center">
 
 [![Aurenza no ar](https://img.shields.io/badge/Aurenza-no_ar-ff2a2a?style=for-the-badge&logo=render&logoColor=white)](https://aurenza-beryl.vercel.app)
 [![Tori Studio no ar](https://img.shields.io/badge/Tori_Studio-no_ar-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tori-studio-editora-website.vercel.app)
 [![Ápice Automotive no ar](https://img.shields.io/badge/%C3%81pice_Automotive-no_ar-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://website-automobile-976v.vercel.app)
-[![Ajudante de Costura na Play Store](https://img.shields.io/badge/Ajudante_de_Costura-Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.scarletstudio.ajudantedecostura)
+[![Ajudante de Costura na Play Store](https://img.shields.io/badge/Ajudante_de_Costura-Google_Play-0d0d0d?style=for-the-badge&logo=google-play&logoColor=ff2a2a&labelColor=0d0d0d)](https://play.google.com/store/apps/details?id=com.scarletstudio.ajudantedecostura)
 
 </div>
 
