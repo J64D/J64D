@@ -18,6 +18,8 @@
 
 </div>
 
+<p align="center">Desenvolvedor Full Stack e Backend com 5 anos de prática — Node.js, TypeScript, React, C#/.NET e Python. Construo APIs REST, sistemas web, aplicativos, automações e agentes de IA, do banco de dados à interface, com projetos reais em produção.</p>
+
 <div align="center">
 
 ![O que eu faço — Backend, Frontend, Dados e IA aplicada, Cloud e Deploy](assets/o-que-eu-faco.png)
@@ -75,7 +77,7 @@
 
 <div align="center">
 
-![Estatísticas do GitHub de Jarod Silva](https://github-readme-stats.vercel.app/api?username=J64D&show_icons=true&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&hide_border=false&locale=pt-br)
+![Estatísticas do GitHub de Jarod Silva](https://github-readme-stats.vercel.app/api?username=J64D&show_icons=true&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&hide_border=false&locale=pt-br&hide_rank=true)
 ![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=J64D&layout=compact&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br&hide=c%2B%2B,java)
 
 </div>
@@ -88,6 +90,7 @@
 
 <div align="center">
 
+[![Aru — The Dark Cat](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=AruTheDarkCatBot&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/AruTheDarkCatBot)
 [![Aurenza](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Aurenza&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Aurenza)
 [![WorkerIn](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=WorkerIn&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/WorkerIn)
 [![API de Análise Preditiva](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=-API-DeAnalise-Preditiva-e-Auditoria-de-Checklists-com-IA&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/-API-DeAnalise-Preditiva-e-Auditoria-de-Checklists-com-IA)
@@ -115,9 +118,14 @@
 
 ## Contato
 
-- LinkedIn: [Jarod da Silva Pereira](https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/)
-- Portfólio: [j64d-portifolio.vercel.app](https://j64d-portifolio.vercel.app)
-- E-mail: [jarodsystem64@gmail.com](mailto:jarodsystem64@gmail.com)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://j64d-portifolio.vercel.app)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jarodsystem64@gmail.com)
+[![Scarlet Studio](https://img.shields.io/badge/Scarlet_Studio-ff2a2a?style=for-the-badge&logoColor=white)](https://scarletstudio.com.br)
+
+</div>
 
 ---
 
