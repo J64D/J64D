@@ -92,12 +92,12 @@
 
 [![Aru — The Dark Cat](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=AruTheDarkCatBot&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/AruTheDarkCatBot)
 [![Aurenza](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Aurenza&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Aurenza)
-[![WorkerIn](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=WorkerIn&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/WorkerIn)
+[![WorkerIn](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=WorkerIn&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/WorkerIN-showcase)
 [![API de Análise Preditiva](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=-API-DeAnalise-Preditiva-e-Auditoria-de-Checklists-com-IA&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/-API-DeAnalise-Preditiva-e-Auditoria-de-Checklists-com-IA)
 [![Chatbot WhatsApp](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Chatbot-Whatsapp-Profissional&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Chatbot-Whatsapp-Profissional)
 [![Tori Studio](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Tori-studio-Editora-website&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Tori-studio-Editora-website)
 [![Ápice Automotive](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=website-automobileAPICE&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/website-automobileAPICE)
-[![Ajudante de Costura](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Ajudante-De-Costura&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/Ajudante-De-Costura)
+[![Ajudante de Costura](https://github-readme-stats.vercel.app/api/pin/?username=J64D&repo=Ajudante-De-Costura&theme=dark&bg_color=0d0d0d&title_color=ff2a2a&icon_color=ff2a2a&text_color=ffffff&border_color=ff2a2a&locale=pt-br)](https://github.com/J64D/AjudanteDeCostura-showcase)
 
 </div>
 
